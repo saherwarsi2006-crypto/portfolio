@@ -131,3 +131,20 @@ footer {
         flex-direction: column;
     }
 }
+
+@media (max-width: 768px) {
+  nav {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .skill-box {
+    width: 100%;
+    margin: 10px 0;
+  }
+
+  input, textarea {
+    width: 100%;
+  }
+}
